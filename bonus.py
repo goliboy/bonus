@@ -8,11 +8,11 @@ else:
     salary = 30000.0
     print("No input given — using default value:")
 
-# Calculate bonus (10%) and total salary
+
 bonus = salary * 0.10
 total_salary = salary + bonus
 
-# Print output
+
 print("\n--- Salary Bonus Calculation ---")
 print("Script Name:", script_name)
 print("Employee Salary:", salary)
